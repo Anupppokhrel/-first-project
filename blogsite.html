@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Site</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Akshar:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playwrite+HU:wght@100..400&display=swap');
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .headcontainer{
+            height: 488px;
+            width: 1440 fill;
+            /* display: grid;
+            grid-template-rows: 1fr;
+            grid-template-columns: 1fr; */
+            /* border: 2px solid gray; */
+           
+            
+        }
+        .semi-container{
+            height:296px;
+            width: 1280px;
+            margin: 96px auto;
+            /* border: 2px solid gray; */
+
+        }
+        .semi-container p{
+            color: #7f56d9;
+            text-align: center;
+            font-family: "Inter", sans-serif;
+            font-weight: bold;
+        }
+        .head{
+            /* border: 1px solid gray; */
+            width: 960px;
+            height: 96px;
+            margin: 0px auto;
+        }
+       .head h1{
+            text-align: center;
+            font-size: 40px;
+            font-family: "Inter", sans-serif;
+            margin-top: 12px;
+            
+        }
+        .txt{
+            width: 500px;
+            height: 65px;
+           margin: 24px auto 0px;
+            /* border: 1px solid gray; */
+            
+            font-family: "Inter", sans-serif;
+        }
+        .txt {
+            text-align: center;
+            color: gray;
+
+        }
+        .email{
+            width: 494px;
+            height: 76px;
+            margin:40px auto;
+            /* border: 1px solid gray; */
+
+        }
+        .email input{
+            padding: 10px;
+            border-radius: 10px;
+            width: 360px;
+            height: 48px;
+            border: 1px solid gray;
+        }
+        .email button{
+            background-color:#7f56d9 ;
+            height: 46px;
+            padding: 10px 20px ;
+            border-radius: 10px;
+            border: 0px solid gray;
+            font-size: 18px;
+            color: white;
+            margin-left: 8px;
+        }
+        .email span{
+            color: gray;
+            font-family: "Inter", sans-serif;
+            font-size: 12px;
+        }
+        font{
+          text-decoration: underline;
+        }
+        .blogcontainer{
+            height: 592px ;
+            width: 100%;
+            /* border: 2px solid gray; */
+            
+
+        }
+        h2 {
+      
+      padding-left: 123px;
+      font-family: "Inter", sans-serif;
+      
+    }
+
+    .blog-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      height: 500px;
+      width:  1280px;;
+      /* border: 2px solid gray; */
+      margin: 20px auto 96px  ;
+      
+    }
+
+    .main-post {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      /* border: 1px solid gray; */
+    }
+
+    .main-post img {
+      width: 100%;
+      
+    }
+
+   
+
+    .olivia {
+      font-size: 20px;
+      color: #6b21a8;
+      font-weight: bold;
+      padding-top: 32px;
+      font-family: "Inter", sans-serif;
+      
+      
+    }
+
+    .main-post h3 {
+      
+      font-family: "Inter", sans-serif;
+      
+      
+    }
+    .main-post p{
+        text-align: left;
+        font-family: "Inter", sans-serif;
+    }
+
+    .butts {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+      font-family: "Inter", sans-serif;
+      
+
+    }
+
+    .butt {
+      padding: 4px 8px;
+      font-size: 18px;
+      border-radius: 20px;
+     
+      
+    }
+
+    .butt.design {
+      background-color: #f9f5ff;
+      color: #7a56cd;
+      
+    }
+
+    .butt.research {
+      background-color: #dbeafe;
+      color: #1e40af;
+    }
+
+    .butt.presentation {
+      background-color:#fff1f3 ;
+      color:#cb3a8a;
+    }
+    .butt.researchs{
+      background-color:#fff1f3 ;
+      color:#cb3a8a;
+    }
+    .butt.designs{
+      background-color: #ecfdf3;
+      color: #1f8a5d;
+    }
+    .butt.designss{
+      background-color: #d2e6f3;
+      color: #5da1c5;
+    }
+    .side-posts {
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+      /* border: 1px solid red; */
+
+      
+       
+    }
+
+    .side-post {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 32px;
+      align-items: start;
+      /* border: 1px solid green; */
+      height: 200px;
+      width: 592 fill;
+      
+      
+     
+    }
+
+    .side-post img {
+      width: 320px;
+      
+      height: 200px;
+    }
+
+    .side-post .butts {
+      margin-bottom: 4px;
+      padding-left: 130px;
+      margin-left: 0px;
+      margin-top: 40px;
+      
+     
+    }
+
+    .side-post h4 {
+      
+      padding-left: 130px;
+      font-family: "Inter", sans-serif;
+      margin-top: 10px;
+      
+    }
+
+    .side-post p {
+      margin: 0 0 8px 24px;
+      color: #555;
+      font-size: 14px;
+      padding-left: 108px;
+      font-family: "Inter", sans-serif;
+      margin-top: 10px;
+      
+
+    }
+    .phoenix{
+        font-size: 20px;
+      color: #6b21a8;
+      font-weight: bold;
+      margin-left: 130px;
+      font-family: "Inter", sans-serif;
+
+    }
+    .lana{
+        font-size: 20px;
+      color: #6b21a8;
+      font-weight: bold;
+      margin-left: 130px;
+       font-family: "Inter", sans-serif;
+
+    }
+    
+    /* second page */
+    .secpage{
+      /* border: 2px solid gray; */
+      width: 1280px;
+      height:900px ;
+      margin: 0px auto;
+      
+    }
+    .secpage .sechead{
+      padding-left: 0px;
+      font-size: 20px;
+      font-family: "Inter", sans-serif;
+      padding-bottom: 32px;
+    }
+    .grid-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap: 20px;
+        row-gap: 48px;
+    }
+
+    .grids {
+        background: white;
+        
+        overflow: hidden;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .grids img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .content {
+        padding: 15px;
+        font-family: "Inter", sans-serif;
+        
+    }
+
+    .author-date {
+        font-size: 15px;
+        color: #666;
+        margin-bottom: 5px;
+        font-family: "Inter", sans-serif;
+        color: #6b21a8;
+        font-weight: bold;
+    }
+
+    .content h3 {
+        margin: 0 0 10px;
+        font-size: 18px;
+        font-family: "Inter", sans-serif;
+    }
+
+    .content p {
+        font-size: 16px;
+        color: #555;
+        margin-bottom: 10px;
+        font-family: "Inter", sans-serif;
+    }
+
+    .tags {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        font-family: "Inter", sans-serif;
+        font-size: 15px;
+    }
+
+    .tagdeg{
+      background-color: #f9f5ff;
+      color: #7a56cd;
+      padding: 5px 5px;
+      border-radius: 12px;
+    }
+    .tagresearch{
+      background-color: #dbeafe;
+      color: #1e40af;
+      padding: 5px 5px;
+      border-radius: 12px;
+
+    }
+    .tagmanagement{
+      background-color:#d9dce6 ;
+      color: #7f85a6;
+      padding: 5px 5px;
+      border-radius: 12px;
+    }
+    .tagproduct{           
+       background-color:#c9e1f0 ;
+      color:#408fba;
+      padding: 5px 5px;
+      border-radius: 12px;           
+    }
+    .tagframework{
+       background-color:#fff6ed ;
+      color:#dc8469 ;
+      padding: 5px 5px;
+      border-radius: 12px;           
+    }
+    .tagsd{
+       background-color: #ecfdf3;
+      color: #1f8a5d;
+      padding: 5px 5px;
+      border-radius: 12px;           
+    }
+    .tagtool{
+       background-color:#fff1f3 ;
+      color:#cb3a8a;
+      padding: 5px 5px;
+      border-radius: 12px;           
+    }
+    .tagsaas{
+       background-color:#fff1f3 ;
+      color:#cd416d ;
+      padding: 5px 5px;
+      border-radius: 12px;                 
+    }
+    .footer{
+            width: 100%;
+            height: 50px;
+            display: flex;
+            margin-top: 50px;
+            color: gray;
+            
+            
+        }
+        .box1{
+            flex-basis: 300px;
+            flex-shrink: 2;
+            height: 50px;
+            /* background-color: yellow; */
+            text-align: center;
+            padding: 20px 20px;
+            font-weight: bold;
+            font-family: "Inter", sans-serif;
+            
+        }
+        .box2{
+            flex-basis: 2000px;
+            flex-shrink: 2;
+            height: 50px;
+            /* background-color: green; */
+            text-align: center;
+            padding-top: 20px ;
+            font-weight: bold;
+            font-family: "Inter", sans-serif;
+            /* letter-spacing: 10px; */
+        }
+        .box3{
+             flex-basis: 300px;
+            flex-shrink: 2;
+            height: 50px;
+            /* background-color: red; */
+            text-align: center;
+            padding: 20px 25px;
+            font-weight: bold;
+            font-family: "Inter", sans-serif;
+        }
+        
+        
+        .nums{
+          display: flex;
+          text-align: center;
+          list-style: none;
+          gap: 20px;
+          padding-left: 400px;
+        }
+    .nums li:hover{
+      background-color:#c9e1f0 ;
+      color:#408fba;
+      padding: 0px 10px;
+      border-radius: 12px;
+      
+    }
+    
+   
+        
+    </style>
+</head>
+<body>
+    <div class="headcontainer"> 
+        <div class="semi-container">
+            <div class="head">
+            <p>Our blog</p>
+     <h1> Stories and Interviews</h1></div>
+     <div class="txt">  Subscribe to learn about new product features, the latest in technology, solutions, and updates.</div>
+     <div class="email"><input type="email" placeholder="Enter your email">
+    <button> Subscribe</button>
+<span>we care about your data in our <font> privacy policy.</font></span></div> </div>
+<div class="blogcontainer">
+    <h2>Recent blog posts</h2>
+    <div class="blog-container">
+
+    <!-- Main post -->
+    <div class="main-post">
+      <img src="https://t4.ftcdn.net/jpg/03/84/55/29/360_F_384552930_zPoe9zgmCF7qgt8fqSedcyJ6C6Ye3dFs.jpg" alt="Main post image" height="228 fill"
+      width="592 fill">
+      <div class="olivia">Olivia Rhye • 20 Jan 2022</div>
+      <h3>UX review presentation</h3>
+      <p>How do you create compelling presentations that wow your colleagues and impress your managers?</p>
+      <div class="butts">
+        <span class="butt design">Design</span>
+        <span class="butt research">Research</span>
+        <span class="butt presentation">Presentation</span>
+      </div>
+    </div>
+
+    <!-- side post -->
+     <div class="side-posts">
+      <div class="side-post">
+        <img src="https://img.freepik.com/free-photo/attractive-young-woman-working-laptop-early-morning_169016-24935.jpg">
+        <div>
+          <div class="phoenix">Phoenix Baker • 19 Jan 2022</div>
+          <h4>Migrating to Linear 101</h4>
+          <p>Linear helps streamline software projects, sprints, tasks, and bug tracking. Here’s how to get…</p>
+          <div class="butts">
+            <span class="butt designss">Design</span>
+            <span class="butt researchs">Research</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-post">
+        <img src="https://i.ytimg.com/vi/_YDS9IjuRc4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCg7Ca6kcj469qfAGzsMbuevjeXGw" alt="Post 2">
+        <div>
+          <div class="lana">Lana Steiner • 18 Jan 2022</div>
+          <h4>Building your API Stack</h4>
+          <p>The rise of RESTful APIs has been met by a rise in tools for creating, testing, and management blah blah  bleeeh......</p>
+          <div class="butts">
+            <span class="butt designs">Design</span>
+            <span class="butt researchs">Research</span>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+</div>
+
+<!-- Second page -->
+<div class="secpage"> 
+  <div class="sechead"><h3>All blog post</h3> </div>
+
+  <div class="grid-container">
+    <div class="grids">
+        <img src="https://www.atlasandboots.com/wp-content/uploads/2019/05/ama-dablam2-most-beautiful-mountains-in-the-world.jpg" alt="Mountains">
+        <div class="content">
+            <div class="author-date">Alec Whitten • 17 Jan 2022</div>
+            <h3>Bill Walsh leadership lessons</h3>
+            <p>Like to know the secrets of transforming a 2–14 team into a 3x Super Bowl winning Dynasty?</p>
+            <div class="tags">
+                <span class="tagdeg">Leadership</span>
+                <span class="tagmanagement">Management</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="grids">
+        <img src="https://images.prismic.io/wildgoose/3a553239-8fde-489a-9ae2-cda33cee940b_team-meeting-games-for-the-office.webp?auto=compress,format" alt="Team meeting">
+        <div class="content">
+            <div class="author-date">Demi Wilkinson • 16 Jan 2022</div>
+            <h3>PM mental models</h3>
+            <p>Mental models are simple expressions of complex processes or relationships.</p>
+            <div class="tags">
+                <span class="tagproduct">Product</span>
+                <span class="tagresearch">Research</span>
+                <span class="tagframework">Frameworks</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="grids">
+        <img src="https://www.makerstations.io/content/images/2023/12/jb-bardoles-desk-setup-02.jpg" alt="Wireframing">
+        <div class="content">
+            <div class="author-date">Candice Wu • 15 Jan 2022</div>
+            <h3>What is Wireframing?</h3>
+            <p>Introduction to Wireframing and its Principles. Learn from the best in the industry.</p>
+            <div class="tags">
+                <span class="tagdeg">Design</span>
+                <span class="tagresearch">Research</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="grids">
+        <img src="https://freerangestock.com/sample/157506/man-arranging-photos-on-a-white-wall.jpg" alt="Collaboration">
+        <div class="content">
+            <div class="author-date">Natali Craig • 14 Jan 2022</div>
+            <h3>How collaboration makes us better designers</h3>
+            <p>Collaboration can make our teams stronger, and our individual designs better.</p>
+            <div class="tags">
+                <span class="tagdeg">Design</span>
+                <span class="tagresearch">Research</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="grids">
+        <img src="https://t3.ftcdn.net/jpg/06/21/25/64/360_F_621256469_pD1JsmhALfxUrHY4zAuN64hCupv8Y6TU.jpg" alt="Coding">
+        <div class="content">
+            <div class="author-date">Drew Cano • 13 Jan 2022</div>
+            <h3>Our top 10 Javascript frameworks to use</h3>
+            <p>JavaScript frameworks make development easy with extensive features and functionalities.</p>
+            <div class="tags">
+                <span class="tagsd">Software Development</span>
+                <span class="tagtool">Tools</span>
+                <span class="tagsaas">SaaS</span>
+            </div>
+        </div>
+    </div>
+ 
+
+    <div class="grids">
+        <img src="https://images.isb.edu/is/image/isbprod/The-Rise-of-Podcasting-India-directory-thumb-jan23-1" alt="Podcast">
+        <div class="content">
+            <div class="author-date">Orlando Diggs • 12 Jan 2022</div>
+            <h3>Podcast: Creating a better CX Community</h3>
+            <p>Starting a community doesn’t need to be complicated, but how do you get started?</p>
+            <div class="tags">
+                <span class="tagdeg">Podcasts</span>
+                <span class="tagmanagement">Customer Success</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+  <div class="box1">← Previous</div>
+        <div class="box2"> <ul class="nums"><li>1</li>
+        <li>2</li>
+        <li>3</li>
+       
+        <li>...</li>
+        <li>8</li>
+        <li>9</li>
+        </ul></div>
+        <div class="box3">Next →</div>
+</div>
+
+</body>
+  

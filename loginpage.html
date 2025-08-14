@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .background {
+        width: 100vw;
+        height: 100vh;
+        background-image: url("https://t3.ftcdn.net/jpg/05/62/11/86/360_F_562118635_bzvwO3e3Ha5jH93OxsNt8jqZg2RF8u4V.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: fixed;
+      }
+      .login-container {
+        height: 500px;
+        width: 400px;
+        background-color: #3e5662;
+        background: linear-gradient(
+          top to bottom,
+          rgba(0, 0, 0, 1),
+          rgba(0, 0, 0, 1)
+        );
+
+        margin: 70px 570px 0px;
+        border-radius: 20px;
+        box-shadow: 0px 0px 10px black;
+
+        box-shadow: 0px 0px 15px orangered inset;
+      }
+      .login-container h1 {
+        text-align: center;
+        font-size: 35px;
+        /* margin-top: 20px; */
+        font-weight: bold;
+        color: rgb(213, 116, 12);
+        padding-top: 20px;
+      }
+      .login-container p {
+        font-size: 15px;
+        color: rgb(179, 179, 179);
+        text-align: center;
+      }
+      .details p {
+        color: rgb(0, 0, 0);
+        padding-top: 80px;
+        font-size: 18px;
+        font-weight: bold;
+        text-align: left;
+        padding-left: 30px;
+      }
+      .name {
+        height: 40px;
+        width: 370px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        border: 2px solid gray;
+        margin: 10px 20px;
+      }
+      .user-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 20px 0px 0px 20px;
+        width: 60px;
+        height: 40px;
+        border: 1px solid gray;
+        border-right: 0px;
+        color: rgb(40, 40, 40);
+      }
+      .butt-bar {
+        text-align: start;
+        height: 37px;
+        width: 300px;
+        border: 0px;
+        border-radius: 0px 20px 20px 0px;
+        font-size: 18px;
+        justify-content: end;
+        /* padding-left: 80px; */
+        background-color: #3e5662;
+      }
+      .butt-bar:focus {
+        outline: 0px;
+      }
+      .pass p {
+        color: rgb(0, 0, 0);
+        padding-top: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        text-align: left;
+        padding-left: 30px;
+      }
+      .forget p {
+        padding-left: 270px;
+      }
+      button {
+        text-align: center;
+        font-size: 18px;
+        background-color: rgb(56, 56, 56);
+        border: 1px solid gray;
+        margin-top: 5px;
+
+        /* font-weight: ; */
+        color: #b4b4b4;
+
+        padding: 8px 100px;
+        border-radius: 15px;
+
+        box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.7);
+        margin-left: 65px;
+      }
+      button:hover {
+        background-color: orangered;
+      }
+      .otheropt {
+        padding-top: 10px;
+      }
+      .icons {
+        margin-top: 10px;
+        margin-left: 140px;
+        font-size: 25px;
+        letter-spacing: 10px;
+      }
+      .fa-facebook {
+        color: blue;
+      }
+      .fa-google {
+        color: green;
+      }
+      .footer {
+        margin-top: 10px;
+      }
+      font {
+        text-decoration: underline;
+        color: blue;
+      }
+      .shads {
+        height: 1px;
+        width: 300px;
+        background-color: #2f758f;
+        margin: 5px auto;
+        /* box-shadow: 10px 10px 50px #2df2ff; */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="background">
+      <div class="login-container">
+        <h1>Login</h1>
+        <p>welcome Back ! Please enter your details.</p>
+        <div class="details"><p>Username:</p></div>
+        <div class="name">
+          <div class="user-icon"><i class="fa-solid fa-user"></i></div>
+          <div>
+            <input type="text" placeholder="" class="butt-bar" />
+          </div>
+        </div>
+
+        <div class="pass"><p>Password:</p></div>
+        <div class="name">
+          <div class="user-icon"><i class="fa-solid fa-eye-slash"></i></div>
+          <div>
+            <input type="password" placeholder="" class="butt-bar" />
+          </div>
+        </div>
+        <div class="forget">
+          <p><u>Forget Password?</u></p>
+        </div>
+        <div class="logg"><button>LOGIN</button></div>
+        <div class="otheropt">
+          <p>Or sign Up Using :</p>
+          <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-google"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+          </div>
+          <div class="footer">
+            <p>Don't have an account? <font>Create Account</font></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="shads"></div>
+    </div>
+  </body>
+</html>
